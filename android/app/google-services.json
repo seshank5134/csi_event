@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "765684223251",
+    "project_id": "clubeventapp-edd8c",
+    "storage_bucket": "clubeventapp-edd8c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765684223251:android:f147ce6fe9e46064121ee6",
+        "android_client_info": {
+          "package_name": "com.example.club_event_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdB40iHPwzWcdAMRH3w_5hyhtgeitICAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765684223251:android:22309666d52713aa121ee6",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdB40iHPwzWcdAMRH3w_5hyhtgeitICAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
